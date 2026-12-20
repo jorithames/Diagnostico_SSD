@@ -46,8 +46,9 @@ Os resultados justificam uma investigação mais aprofundada. Entretanto, não p
 
 ## Evidências
 
-As capturas de tela dos testes estão organizadas nas pastas:
+As capturas de tela relacionadas à análise SMART estão disponíveis nesta pasta:
 
-- `../powershell/`
-- `./`
+- `./01-crystaldiskinfo-captura-1.jpeg`
+- `./02-crystaldiskinfo-captura-2.jpeg`
 
+As demais evidências da investigação estão organizadas nas pastas correspondentes dentro de `evidencias/`.
