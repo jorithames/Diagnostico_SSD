@@ -53,5 +53,5 @@ Os resultados serão cruzados com os erros de leitura, resultados do CHKDSK e ev
 
 ## 7. Evidências
 
-- 01-crystaldiskinfo-captura-1.png
-- 02-crystaldiskinfo-captura-2.png
+- 01-crystaldiskinfo-captura-1.jpeg
+- 02-crystaldiskinfo-captura-2.jpeg
