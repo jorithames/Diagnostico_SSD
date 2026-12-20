@@ -8,13 +8,13 @@ Registrar as características físicas do SSD investigado e os procedimentos de 
 
 1. **01-ssd-identificacao-fisica.jpeg** — Identificação física do SSD TGT SEAL ST de 240 GB, incluindo embalagem e modelo comercial.
 
-2. **02-ssd-placa-eletronica.jpeg** — Registro visual da placa eletrônica e dos componentes internos do dispositivo após sua abertura.
+2. **02-ssd-placa-eletronica.jpg** — Registro visual da placa eletrônica e dos componentes internos do dispositivo após sua abertura.
 
-3. **03-ssd-instalado-no-computador.jpeg** — Registro do SSD instalado no gabinete do computador.
+3. **03-ssd-instalado-no-computador.jpg** — Registro do SSD instalado no gabinete do computador.
 
-4. **04-preparacao-medicao-eletrica.jpeg** — Preparação do equipamento e das pontas de prova para inspeção elétrica.
+4. **04-preparacao-medicao-eletrica.jpg** — Preparação do equipamento e das pontas de prova para inspeção elétrica.
 
-5. **05-medicao-multimetro.jpeg** — Registro do multímetro configurado para iniciar a medição. Esta imagem não representa um resultado de medição.
+5. **05-medicao-multimetro.jpg** — Registro do multímetro configurado para iniciar a medição. Esta imagem não representa um resultado de medição.
 
 ## Observações
 

@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Documentar os testes realizados no SSD SATA de 240 GB (JM​​icron Tech), identificado como Disco 1 e associado à unidade D:.
+Documentar os testes realizados no SSD SATA de 240 GB, modelo TGT-SLST-240, apresentado ao Windows com o nome JMicron Tech, identificado como Disco 1 e associado à unidade D:.
 
 ## Sequência dos testes
 
@@ -10,7 +10,7 @@ Documentar os testes realizados no SSD SATA de 240 GB (JM​​icron Tech), iden
 
 Foi executado o comando `chkdsk D: /scan` para verificar a integridade do sistema de arquivos NTFS.
 
-**Resultado:** foram identificados erros na estrutura do sistema de arquivos, incluindo segmentos de registro de arquivo inválidos. A verificação não conseguiu concluir a correção em modo somente leitura.
+**Resultado:** A verificação identificou erros na estrutura do sistema de arquivos, mas não conseguiu concluir normalmente a análise em modo somente leitura.
 
 ### 2. Tentativa de correção com CHKDSK (/f)
 
@@ -46,9 +46,6 @@ Os resultados justificam uma investigação mais aprofundada. Entretanto, não p
 
 ## Evidências
 
-As capturas de tela relacionadas à análise SMART estão disponíveis nesta pasta:
-
-- `./01-crystaldiskinfo-captura-1.jpeg`
-- `./02-crystaldiskinfo-captura-2.jpeg`
+As capturas de tela dos testes de diagnóstico estão disponíveis nesta pasta.
 
 As demais evidências da investigação estão organizadas nas pastas correspondentes dentro de `evidencias/`.

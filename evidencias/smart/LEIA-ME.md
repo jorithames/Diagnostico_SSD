@@ -30,7 +30,7 @@ Nas capturas analisadas:
 
 ## 4. Interpretação preliminar
 
-Os atributos 05, B2 e C5 apresentam valores brutos diferentes de zero, indicando condições que merecem investigação.
+Os atributos 05, B2 e C5 apresentam valores brutos diferentes de zero. Entretanto, como não foi confirmada a codificação específica utilizada pelo firmware, não é possível determinar com segurança o significado exato desses valores.
 
 Os atributos C6 e C7 aparecem zerados nas duas capturas.
 
